@@ -1,0 +1,8 @@
+- `normalize_city` matched aliases case-sensitively; it now trims, folds case and normalizes names.
+- `min_years` selected the last range value; it now selects the smallest numeric value.
+- `dedupe` compared company, title and city with case sensitivity; comparisons are now case-insensitive.
+- URLs are not part of the documented duplicate identity (company + title + city).
+- Added `search()` with city and role filters, fresher-only control and newest-first sorting.
+- Added a dependency-free WSGI `GET /jobs` endpoint; `city`, `q` and `fresher_only` are supported.
+- Kept the supplied tests unchanged; added five focused tests for search behavior.
+- No deployment was completed; the API runs locally with `python server.py` and supports HOST/PORT environment variables.
